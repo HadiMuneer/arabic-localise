@@ -24,6 +24,9 @@ git clone https://github.com/HadiMuneer/arabic-localise ~/.claude/skills/arabic-
 
 Then ask Claude Code something like "translate my game to Arabic".
 
+For manga and comics, install the companion skill
+[manga-arabic](https://github.com/HadiMuneer/manga-arabic).
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
