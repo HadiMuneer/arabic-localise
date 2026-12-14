@@ -23,3 +23,7 @@ git clone https://github.com/HadiMuneer/arabic-localise ~/.claude/skills/arabic-
 ```
 
 Then ask Claude Code something like "translate my game to Arabic".
+
+## License
+
+MIT, see [LICENSE](LICENSE).
